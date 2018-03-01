@@ -1,9 +1,6 @@
 # Welcome to the INGInious wiki
 
-The objective of this wiki is giving documentation related to **How to: deploy on your localhost, create a new container, among others. Additionally, How it works, how it has been designed, and much more.**
-
-
-
+The objective of this wiki is giving documentation related to **How to deploy on your localhost, how to create a new container, among others. Additionally, How it works, how it has been designed, and much more.**
 
 ## INGInious
 
