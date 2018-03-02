@@ -1,6 +1,6 @@
 # How to assess a project
 ## Introduction
-Project evaluation is possible throughout the _project upload_ subproblem type. As well as _code multiple languages_ subproblem it can be added to a specific task. It manages the same parameters such as time limit, memory limit, and output limit; the grader tab allows to create the subproblem _run file_ dynamically
+Project evaluation is possible throughout the _project upload_ subproblem type. As well as _code multiple languages_ subproblem it can be added to a specific task. It manages the same parameters such as time limit, memory limit, and output limit. Additionally, the grader tab allows to create the subproblem _run file_ dynamically.
 
 Project upload is supported for the following languages:
 * **Java**
@@ -10,3 +10,21 @@ Project upload is supported for the following languages:
 Do not forget to select the *multiple_languages* container to be capable to judge projects with the languages mentioned above.
 
 ## Upload a project
+
+A *.zip* file must be submitted to assess a project and depending on the selected language there is a convention to submit a project onto the platform, these conventions are describe for each language as follows.
+
+### Java
+Submissions for projects written in Java are supported for _1.7 and 1.8 JDK_ versions. To submit a Java project, the _zip_ file containing a _src_ folder and a _lib_ folder must be provided.
+
+* **src:** this is the folder where **all** the code written must be located, this includes a _Main.java_ file which start the program execution.
+
+* **lib:** this is the folder where **all** the dependencies used must be located, this includes _.jar_ files and _.class_ files.
+
+**Note:** Do not compress a folder containing the _src_ and _lib_ folders, instead it, select _src_ and _lib_ folders and compress them into a file _zip_ file. See the picture below and the Java example for a better understanding.
+
+
+### C/C++
+
+GCC and G++ 4.8.5 are already installed. To submit a C/C++ project, a _zip_ file must be provided. This _zip_ file must contain the source code and dependencies in the way the user likes, thus, a **Makefile** has to be submitted in the _zip_ file. The _makefile_ is in charge of compiling the project and execute it.
+
+See the C++ example for more understanding.
