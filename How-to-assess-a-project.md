@@ -25,6 +25,6 @@ Submissions for projects written in Java are supported for _1.7 and 1.8 JDK_ ver
 
 ### C/C++
 
-GCC and G++ 4.8.5 are already installed. To submit a C/C++ project, a _zip_ file must be provided. This _zip_ file must contain the source code and dependencies in the way the user likes, thus, a **Makefile** ( Go to [How to create a Makefile](https://github.com/JuezUN/INGInious/wiki/How-to-create-a-Makefile) has to be submitted in the _zip_ file. The _makefile_ is in charge of compiling the project and execute it.
+GCC and G++ 4.8.5 are already installed. To submit a C/C++ project, a _zip_ file must be provided. This _zip_ file must contain the source code and dependencies in the way the user likes, thus, a **Makefile** ( Go to [How to create a Makefile](https://github.com/JuezUN/INGInious/wiki/How-to-create-a-Makefile)) has to be submitted in the _zip_ file. The _makefile_ is in charge of compiling the project and execute it.
 
 See the C++ example for more understanding.
