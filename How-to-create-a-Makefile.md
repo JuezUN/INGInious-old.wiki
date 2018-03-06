@@ -8,6 +8,10 @@ The Make program is a utility that allows to build executable programs and libra
 
 
 
+In order to use the Make program, must be written th file _Makefile_ in plain text and this must describe the relationship between the program to generate and the source files. Usually in a program, the executable file es updated from the object files and these are obtained from the source code files. 
+
+**For more details please click on the next link to download the complete tutorial:**
+
 [Make multiplefiles](assets/make_multiplefiles.pdf)
 
 

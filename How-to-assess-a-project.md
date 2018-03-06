@@ -22,7 +22,11 @@ Submissions for projects written in Java are supported for _1.7 and 1.8 JDK_ ver
 
 **Note:** Do not compress a folder containing the _src_ and _lib_ folders, instead it, select _src_ and _lib_ folders and compress them into a file _zip_ file. See the picture below for a better understanding.
 
-[[assets/How_to_asses_a_project_Java.png]]
+![](assets/How_to_asses_a_project_Java.png)
+
+
+
+[Java example](assets/project_examples/java_example.zip)
 
 ### C/C++
 
