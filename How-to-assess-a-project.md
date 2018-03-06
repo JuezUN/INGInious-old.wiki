@@ -36,7 +36,7 @@ Remember that the _zip_ file must contain directly the _main.py_ file. That is t
 
 ##### Compare
 
-[[How_to_assess_a_projecto_python.png]]
+[[assets/How_to_assess_a_projecto_python.png]]
 
 _Incorrect.zip_ (Left image) was compressed from outside while _Python2.zip_ (Right image and the correct one) was compressed from inside the project folder. In other words, **once the project is decompressed, we should have a file structure as if we were inside you project folder (not outside).**
 
