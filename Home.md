@@ -2,6 +2,10 @@
 
 The objective of this wiki is giving documentation related to **How to deploy on your localhost, how to create a new container, among others. Additionally, How it works, how it has been designed, and much more.**
 
+This INGInious version is for **Universidad Nacional de Colombia** and born as a necessity in the university to grade the students in an academic way instead of competitive way.
+
+![Universidad Nacional de Colombia](assets/images/UNAL_image.jpg)
+
 ## INGInious
 
 INGInious is an intelligent grader that allows secured and automated testing of code made by students.

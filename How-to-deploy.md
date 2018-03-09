@@ -1,4 +1,4 @@
-# How to Deploy
+# How to Deploy on your localhost
 
 In this section you will see **How to deploy INGInious on your localhost**.
 
@@ -9,13 +9,13 @@ The app need the following dependencies:
 * [mongodb v3.2 or greater](https://docs.mongodb.com/manual/installation/)
 
 ## Download repository 
-To deploy all the platform, you need to clone the [Deployment repository](https://github.com/JuezUN/Deployment). 
+First of all, you need to clone the [Deployment repository](https://github.com/JuezUN/Deployment). 
 
-After that, you will open the _deployment_configuration.env_ file and make the initial and very easy configuration, we recommend to specify wisely the `JUDGE_HOME` variable in this file because this folder will have all the app's repositories and files. 
+After that, open **_deployment_configuration.env_** file and specify wisely the `JUDGE_HOME` variable value as this variable stores the route where you will have all the necessary repositories and files. 
 
-well, now the only thing that you need to do is run the _run.sh_ file and all the microservices will install and run in you localhost
+Now open your console and the _run.sh_ file, this file will download, configure and run all the repositories on your localhost.
 
-All ready? Now you can see the INGinius app running in [127.0.0.1:8080](http://localhost:8080),If your change the `INGINIOUS_PORT` variable in the _deployment_configuration.env_ file, the app is running in 127.0.0.1:[INGINIOUS_PORT].
+All ready? Now you can see the INGinius app running in [127.0.0.1:8080](http://localhost:8080), or If you changed the `INGINIOUS_PORT` variable in the _deployment_configuration.env_ file, the app will be running in 127.0.0.1:[INGINIOUS_PORT].
 
 
 [Now you can go to how to configure](https://github.com/JuezUN/INGInious/wiki/How-to-configure)

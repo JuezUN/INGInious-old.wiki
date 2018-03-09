@@ -43,11 +43,11 @@ The last file, **tasks_problems**, is the main file here and in order to add a n
 
 In this case, as we want to add a new functionality for the *CodeProblem* subproblems (the possibility to choose any language for a submission) we extend from the *CodeProblem* and create a new Class that will handle the objects of our desired new subproblem.
 
-![](assets/image1_new_subproblem.png)
+![](assets/images/image1_new_subproblem.png)
 
 And define a new type of subproblem overriding the method **get_type**
 
-![](assets/image2_new_subproblem.png)
+![](assets/images/image2_new_subproblem.png)
 
 Now, to referring to this type of subproblem we’ll always ask about the type, and it has to be “*code-multiple-languages*”.
 
@@ -57,7 +57,7 @@ _inginious/common/tasks.py_
 
 In the task_problem_types object. Which contains all the available subproblems that a Task can hold.
 
-![](assets/image3_new_subproblem.png)
+![](assets/images/image3_new_subproblem.png)
 
 ##### Common package
 
@@ -113,7 +113,7 @@ As well as there are a set of Classes to control the type of subproblems objects
 
 Actually, this classes render the html file that will be showed to the user. In the example of the multiple languages subproblem will be something like this:
 
-![](assets/image4_new_subproblem.png)
+![](assets/images/image4_new_subproblem.png)
 
 It must extend from the class created in inginious.common.tasks_problems.py and from some of the Displayable classes defined in this file.
 

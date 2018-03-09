@@ -13,7 +13,7 @@ A container can be seen as a 'Operating System' with customized configurations. 
 
 When you open the link given before, you will see the next files:
 
-![](assets/image1_create_container.png)
+![](assets/images/image1_create_container.png)
 
 Into the **batch** folder you will find the code related to the containers that are in charge of **bock processing** . This containers are used for processing many submissions at the same time, and it is useful for use a plagiarism detector in the submissions.
 
@@ -21,13 +21,13 @@ Into the **grading**  folder you will find the code related to the grading conta
 
 The following diagram shows the hierarchy associated to the containers. As you can observe, the containers that are used in the platform are the ones that are at last level (*Java8*, *C++*, *Python3*, ... ) . 
 
-![](assets/image2_new_container.png)
+![](assets/images/image2_new_container.png)
 
 For the purpose to illustrate *how to create a new container* , first of all we will observe how have been created the already created ones, so that when you create one by your own it will be easier.
 
 ##### Example: C++ container
 
-![](assets/image3_new_container.png)
+![](assets/images/image3_new_container.png)
 
 **FROM** clause specifies the immediate ancestor from the new container will inherit, for this case, this will be the *base container.*
 
@@ -65,7 +65,7 @@ git checkout -b my-branch
 
 Next image shows the above steps:
 
-![](assets/image4_new_container.png)
+![](assets/images/image4_new_container.png)
 
 #### 2. Create folder related to the container to create:
 
@@ -81,7 +81,7 @@ Create your new container folder (replace *my-container* with the desired name f
 mkdir my-container
 ```
 
-![](assets/image5_new_container.png)
+![](assets/images/image5_new_container.png)
 
 #### 3. Copy files and/or necessary dependencies not installable by yum
 
@@ -100,7 +100,7 @@ Replace '_my-container_' with the of your container's name (folder's name). Then
 
 **Note:** You are able to change the parent container (in this case is *multilang*). That means, that you can grade in multiple languages at the same time that you add new dependencies.
 
-![asdad](assets/image6_new_container.png)
+![asdad](assets/images/image6_new_container.png)
 
 This *Dockerfile* copies the verilog installer through the **ADD** clause and installs it through the command in the **RUN** clause. For more information about supported clauses, please  consult the [official documentation](https://docs.docker.com/engine/reference/builder/#from).
 
@@ -116,9 +116,7 @@ bash build-container.sh my-container
 
 The following image shows how is compiled a container, in this case have been compiled the Verilog container.
 
-![image 5](assets/image7_new_container.png)
-
-
+![image 5](assets/images/image7_new_container.png)
 
 **Note:** If you are working on the server, jump to step 10.
 
@@ -136,21 +134,21 @@ git push --set-upstream origin my-branch
 
 Go to the [repository](https://github.com/JuezUN/INGInious-containers) in GitHub, click on **Pull Requests** tab and click on **New pull request** button. Chose *JuezUN/INGinious containers* as **base fork**.
 
-![](assets/image8_new_container.png)
+![](assets/images/image8_new_container.png)
 
 In **compare** select **my-branch** and click on **Create pull request**
 
-![](assets/image9_new_container.png)
+![](assets/images/image9_new_container.png)
 
 
 
 Will appear a text area where you have to specify the realized changes. Then, request a review to one of the project managers.
 
-![](assets/image10_new_container.png)
+![](assets/images/image10_new_container.png)
 
 Click on **merge pull request** to finish the process.
 
-![](assets/image11_new_container.png)
+![](assets/images/image11_new_container.png)
 
 #### 8. Update repository in the server
 
@@ -190,8 +188,8 @@ This will execute the service again with the installed container and the '&' cha
 
 Next images shows what was mentioned above: 
 
-![](assets/image12_new_container.png)
+![](assets/images/image12_new_container.png)
 
 If everything was right, now you will be able to see the new container when you are creating a new task (*Verilog* for this case) .
 
-![](assets/image13_new_container.png)
+![](assets/images/image13_new_container.png)
