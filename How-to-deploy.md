@@ -16,6 +16,3 @@ After that, open **_deployment_configuration.env_** file and specify wisely the 
 Now open your console and the _run.sh_ file, this file will download, configure and run all the repositories on your localhost.
 
 All ready? Now you can see the INGinius app running in [127.0.0.1:8080](http://localhost:8080), or If you changed the `INGINIOUS_PORT` variable in the _deployment_configuration.env_ file, the app will be running in 127.0.0.1:[INGINIOUS_PORT].
-
-
-[Now you can go to how to configure](https://github.com/JuezUN/INGInious/wiki/How-to-configure)
