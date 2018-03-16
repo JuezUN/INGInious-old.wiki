@@ -1,7 +1,7 @@
 * [Home](Home.md)
 * **Installation, Deployment and update:**
-  * [How to deploy](How-to-deploy.md)
-  * [Common problems](Common-problems.md) ?
+  * [How to deploy](How-to-deploy)
+  * [Common problems](Common-problems.md)
 * **User's Documentation:**
    - [Course administration](Course-administration.md)
      - Tasks:
